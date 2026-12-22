@@ -1,15 +1,15 @@
-# Hi, I'm Pratham 👋
+# Hi, I'm Pratham 
 
 I'm a student at **IIIT Bangalore** working where **digital hardware meets machine learning**: accelerators for transformers, low-power circuits, and small models that run on microcontrollers.
 
-- 🔭 Working on **RTL and synthesis for AI accelerators**: sparse systolic arrays and CORDIC-based RoPE for LLMs
-- 🌱 Learning **ASIC design flow, SystemVerilog and edge AI pipelines**
-- 👯 Open to collaborating on **RISC-V, AI accelerators and low-power embedded systems**
-- 🤝 Looking for help with **analog layout**
-- 💬 Ask me about **Verilog, digital logic, Embedded C and machine learning for healthcare**
-- ⚡ Fun fact: I believe 80% of hardware design is just debugging timing violations!
+-  Working on **RTL and synthesis for AI accelerators**: sparse systolic arrays and CORDIC-based RoPE for LLMs
+-  Learning **ASIC design flow, SystemVerilog and edge AI pipelines**
+-  Open to collaborating on **RISC-V, AI accelerators and low-power embedded systems**
+-  Looking for help with **analog layout**
+-  Ask me about **Verilog, digital logic, Embedded C and machine learning for healthcare**
+-  Fun fact: I believe 80% of hardware design is just debugging timing violations!
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### Hardware for AI
 
