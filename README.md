@@ -2,6 +2,8 @@
 
 I'm a student at **IIIT Bangalore** working where **digital hardware meets machine learning**: accelerators for transformers, low-power circuits, and small models that run on microcontrollers.
 
+**My site:** [pratham007000.github.io](https://pratham007000.github.io/)
+
 -  Working on **RTL and synthesis for AI accelerators**: sparse systolic arrays and CORDIC-based RoPE for LLMs
 -  Learning **ASIC design flow, SystemVerilog and edge AI pipelines**
 -  Open to collaborating on **RISC-V, AI accelerators and low-power embedded systems**
